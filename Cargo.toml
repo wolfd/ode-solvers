@@ -16,7 +16,7 @@ categories = ["science"]
 license = "Apache-2.0"
 
 [dependencies]
-nalgebra = "0.34.1"
+nalgebra = "0.35"
 num-traits = "0.2.19"
 simba = "0.9.0"
 thiserror = "2.0.11"
