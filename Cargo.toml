@@ -18,7 +18,7 @@ license = "Apache-2.0"
 [dependencies]
 nalgebra = "0.35"
 num-traits = "0.2.19"
-simba = "0.9.0"
+simba = "0.10"
 thiserror = "2.0.11"
 serde = { version = "1.0.218", features = ["derive"] }
 
